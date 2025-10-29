@@ -53,7 +53,9 @@
               id="phoneNumber"
               pattern="[0-9]{11}"
               placeholder="DDD + números sem espaços ou hífens"
+              aria-describedby="phoneHelp"
             />
+            <small id="phoneHelp">Preencha com 11 dígitos no formato: DDD + número sem espaços, hífens ou caractéres especiais.</small>
             <br />
             <label for="image">Upload de foto</label>
             <input type="file" accept="image/*" name="userImage" id="image" />
