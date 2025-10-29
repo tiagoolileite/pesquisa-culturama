@@ -1,11 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pesquisa Culturama</title>
 </head>
+
 <body>
-    
+    <header>
+        <h1>Pesquisa Online</h1>
+    </header>
+
+    <section>
+        <form action="" method="get">
+            <fieldset>
+                <!-- Dados Pessoais -->
+                <legend>Dados Pessoais</legend>
+
+                <label for="userName">Nome</label>
+                <input type="text" name="userName" id="userName" required />
+                <br />
+                <label for="userAge">Idade</label>
+                <input type="number" name="userAge" id="userAge" min="12" max="100" required />
+                <br />
+                <label for="userBirthDate">Data de nascimento</label>
+                <input type="date" name="userBirthDate" id="userBirthDate" />
+                <br />
+                <label for="userEmail">E-mail</label>
+                <input type="email" name="userEmail" id="userEmail" required />
+                <br />
+                <label for="userPhoneNumber">Telefone</label>
+                <input type="tel" name="userPhoneNumber" id="userPhoneNumber" pattern="[0-9]{11}"
+                    placeholder="DDD + números sem espaços ou hífens" />
+                <br />
+                <label for="userImage">Upload de foto</label>
+                <input type="file" accept="image/*" name="userImage" id="userImage" />
+                <br />
+        </form>
+        </fieldset>
+        <button type="submit">Enviar</button>
+    </section>
 </body>
+
 </html>
