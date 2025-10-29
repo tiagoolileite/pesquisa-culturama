@@ -1,123 +1,149 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pesquisa Culturama</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <header>
-        <h1>Pesquisa Online</h1>
+      <h1>Pesquisa Online</h1>
     </header>
 
     <section>
-        <form action="" method="get">
-            <!-- <fieldset>
-                 Dados Pessoais
-                <legend>Dados Pessoais</legend>
+      <form action="" method="get">
+        <fieldset>
+          Dados Pessoais
+          <legend>Dados Pessoais</legend>
 
-                <label for="userName">Nome</label>
-                <input type="text" name="userName" id="userName" required />
-                <br />
-                <label for="userAge">Idade</label>
-                <input type="number" name="userAge" id="userAge" min="12" max="100" required />
-                <br />
-                <label for="userBirthDate">Data de nascimento</label>
-                <input type="date" name="userBirthDate" id="userBirthDate" />
-                <br />
-                <label for="userEmail">E-mail</label>
-                <input type="email" name="userEmail" id="userEmail" required />
-                <br />
-                <label for="userPhoneNumber">Telefone</label>
-                <input type="tel" name="userPhoneNumber" id="userPhoneNumber" pattern="[0-9]{11}"
-                    placeholder="DDD + números sem espaços ou hífens" />
-                <br />
-                <label for="userImage">Upload de foto</label>
-                <input type="file" accept="image/*" name="userImage" id="userImage" />
-                <br />
-            </fieldset> 
-            <fieldset>
-                <legend>Perfil</legend>
+          <label for="userName">Nome</label>
+          <input type="text" name="userName" id="userName" required />
+          <br />
+          <label for="userAge">Idade</label>
+          <input
+            type="number"
+            name="userAge"
+            id="userAge"
+            min="12"
+            max="100"
+            required
+          />
+          <br />
+          <label for="userBirthDate">Data de nascimento</label>
+          <input type="date" name="userBirthDate" id="userBirthDate" />
+          <br />
+          <label for="userEmail">E-mail</label>
+          <input type="email" name="userEmail" id="userEmail" required />
+          <br />
+          <label for="userPhoneNumber">Telefone</label>
+          <input
+            type="tel"
+            name="userPhoneNumber"
+            id="userPhoneNumber"
+            pattern="[0-9]{11}"
+            placeholder="DDD + números sem espaços ou hífens"
+          />
+          <br />
+          <label for="userImage">Upload de foto</label>
+          <input type="file" accept="image/*" name="userImage" id="userImage" />
+          <br />
+        </fieldset>
+        <fieldset>
+          <legend>Perfil</legend>
 
-                <p>Gênero: </p>
-                <input type="radio" name="userGender" id="userGender" value="feminino">
-                <label for="userGender">Feminino</label>
+          <p>Gênero:</p>
+          <input
+            type="radio"
+            name="userGender"
+            id="userGender"
+            value="feminino"
+          />
+          <label for="userGender">Feminino</label>
 
-                <input type="radio" name="userGender" id="userGender" value="masculino">
-                <label for="userGender">Masculino</label>
+          <input
+            type="radio"
+            name="userGender"
+            id="userGender"
+            value="masculino"
+          />
+          <label for="userGender">Masculino</label>
 
-                <input type="radio" name="userGender" id="userGender" value="notInformed">
-                <label for="userGender">Prefiro não Informar</label>
-                <br>
+          <input
+            type="radio"
+            name="userGender"
+            id="userGender"
+            value="notInformed"
+          />
+          <label for="userGender">Prefiro não Informar</label>
+          <br />
 
-                <label for="userMaritalStatus">Estado civil:</label>
-                <select name="userMaritalStatus" id="userMaritalStatus">
-                    <option value="notInformed">Selecione...</option>
-                    <option value="casado">Casado</option>
-                    <option value="solteiro">Solteiro</option>
-                    <option value="divorciado">Divorciado</option>
-                    <option value="casado">União estável</option>
+          <label for="userMaritalStatus">Estado civil:</label>
+          <select name="userMaritalStatus" id="userMaritalStatus">
+            <option value="notInformed">Selecione...</option>
+            <option value="casado">Casado</option>
+            <option value="solteiro">Solteiro</option>
+            <option value="divorciado">Divorciado</option>
+            <option value="casado">União estável</option>
+          </select>
 
-                </select>
+          <label for="userState">Estado:</label>
+          <select name="userState" id="userState">
+            <option value="acre">Acre</option>
+            <option value="alagoas">Alagoas</option>
+            <option value="amapa">Amapá</option>
+            <option value="amazonas">Amazonas</option>
+            <option value="bahia">Bahia</option>
+            <option value="ceara">Ceará</option>
+            <option value="distritoFederal">Distrito Federal</option>
+            <option value="espiritoSanto">Espírito Santo</option>
+            <option value="goias">Goiás</option>
+            <option value="maranhao">Maranhão</option>
+            <option value="matoGrossoDoSul">Mato Grosso do Sul</option>
+            <option value="matoGrosso">Mato Grosso</option>
+            <option value="minasGerais">Minas Gerais</option>
+            <option value="para">Pará</option>
+            <option value="paraiba">Paraíba</option>
+            <option value="parana">Paraná</option>
+            <option value="pernambuco">Pernambuco</option>
+            <option value="piaui">Piauí</option>
+            <option value="rioDeJaneiro">Rio de Janeiro</option>
+            <option value="rioGrandeDoNorte">Rio Grande do Norte</option>
+            <option value="rioGrandeDoSul">Rio Grande do Sul</option>
+            <option value="rondonia">Rondônia</option>
+            <option value="roraima">Roraima</option>
+            <option value="santaCatarina">Santa Catarina</option>
+            <option value="saoPaulo">São Paulo</option>
+            <option value="sergipe">Sergipe</option>
+            <option value="tocantins">Tocantins</option>
+          </select>
 
-                <label for="userState">Estado:</label>
-                <select name="userState" id="userState">
-                    <option value="acre">Acre</option>
-                    <option value="alagoas">Alagoas</option>
-                    <option value="amapa">Amapá</option>
-                    <option value="amazonas">Amazonas</option>
-                    <option value="bahia">Bahia</option>
-                    <option value="ceara">Ceará</option>
-                    <option value="distritoFederal">Distrito Federal</option>
-                    <option value="espiritoSanto">Espírito Santo</option>
-                    <option value="goias">Goiás</option>
-                    <option value="maranhao">Maranhão</option>
-                    <option value="matoGrossoDoSul">Mato Grosso do Sul</option>
-                    <option value="matoGrosso">Mato Grosso</option>
-                    <option value="minasGerais">Minas Gerais</option>
-                    <option value="para">Pará</option>
-                    <option value="paraiba">Paraíba</option>
-                    <option value="parana">Paraná</option>
-                    <option value="pernambuco">Pernambuco</option>
-                    <option value="piaui">Piauí</option>
-                    <option value="rioDeJaneiro">Rio de Janeiro</option>
-                    <option value="rioGrandeDoNorte">Rio Grande do Norte</option>
-                    <option value="rioGrandeDoSul">Rio Grande do Sul</option>
-                    <option value="rondonia">Rondônia</option>
-                    <option value="roraima">Roraima</option>
-                    <option value="santaCatarina">Santa Catarina</option>
-                    <option value="saoPaulo">São Paulo</option>
-                    <option value="sergipe">Sergipe</option>
-                    <option value="tocantins">Tocantins</option>
-
-                </select>
-
-                <label for="userCity">Cidade</label>
-                <input type="text" name="userCity" id="userCity" autocomplete="address-level2" placeholder="Ex.: Barueri" />
-
-
-
-            </fieldset> -->
-            <fieldset>
-                <legend>Hábitos</legend>
-                <p>Redes Sociais:</p>
-                <input type="checkbox" name="social" id="social" value="instagram">
-                <label for="social">Instagram</label>
-                <br>
-                <input type="checkbox" name="social" id="social" value="facebook">
-                <label for="social">Facebook</label>
-                <br>
-                <input type="checkbox" name="social" id="social" value="linkedin">
-                <label for="social">LinkedIn</label>
-                <br>
-                <input type="checkbox" name="social" id="social" value="x">
-                <label for="social">X</label>
-            </fieldset>
-            <button type="submit">Enviar</button>
-        </form>
+          <label for="userCity">Cidade</label>
+          <input
+            type="text"
+            name="userCity"
+            id="userCity"
+            autocomplete="address-level2"
+            placeholder="Ex.: Barueri"
+          />
+        </fieldset>
+        <fieldset>
+          <legend>Hábitos</legend>
+          <p>Redes Sociais:</p>
+          <input type="checkbox" name="social" id="social" value="instagram" />
+          <label for="social">Instagram</label>
+          <br />
+          <input type="checkbox" name="social" id="social" value="facebook" />
+          <label for="social">Facebook</label>
+          <br />
+          <input type="checkbox" name="social" id="social" value="linkedin" />
+          <label for="social">LinkedIn</label>
+          <br />
+          <input type="checkbox" name="social" id="social" value="x" />
+          <label for="social">X</label>
+        </fieldset>
+        <button type="submit">Enviar</button>
+      </form>
     </section>
-</body>
-
+  </body>
 </html>
